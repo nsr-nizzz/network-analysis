@@ -2,6 +2,9 @@
 
 This is my write-up for the **SteelCoffee** traffic analysis exercise from Malware-Traffic-Analysis.net. Here is how I investigated the PCAP file using Wireshark to find the infected host and identify the malware.
 
+Link:
+https://malware-traffic-analysis.net/2020/04/24/index.html
+
 ---
 
 ## Environment Details
